@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jgebang.com/sitemap.xml
+Sitemap: https://jgebang.com/blog/sitemap.xml
