@@ -19,17 +19,17 @@
     })();
   </script>
   <title>jing - information</title>
-  <meta name="description" content="About me page for jing&#39;s portfolio website" />
+  <meta name="description" content="Jing leads DevOps, backend and systems architecture, most recently as CTO at Unnotech. Career, how I work, and a link to the full CV." />
   <meta name="keywords" content="jing, portfolio" />
   <meta property="og:title" content="jing - information" />
-  <meta property="og:description" content="About me page for jing&#39;s portfolio website" />
+  <meta property="og:description" content="Jing leads DevOps, backend and systems architecture, most recently as CTO at Unnotech. Career, how I work, and a link to the full CV." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jgebang.com/about" />
   <meta property="og:site_name" content="jgebang" />
   <meta property="og:image" content="https://jgebang.com/jbassets/avatar-test.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="jing - information" />
-  <meta name="twitter:description" content="About me page for jing&#39;s portfolio website" />
+  <meta name="twitter:description" content="Jing leads DevOps, backend and systems architecture, most recently as CTO at Unnotech. Career, how I work, and a link to the full CV." />
   <meta name="twitter:image" content="https://jgebang.com/jbassets/avatar-test.jpg" />
   <link rel="canonical" href="https://jgebang.com/about" />
   <link rel="icon" href="/icon.png" type="image/png" />
@@ -106,7 +106,7 @@ srcset="/jbassets/op/jgebang-init-opt-64.WEBP 64w, /jbassets/op/jgebang-init-opt
   </nav>
 </header>
     <main class="site-main" id="content">
-<section class="about-hero paper-card">
+<section class="about-hero">
   <div class="about-portrait-col">
     <div class="about-portrait-frame">
       <img
@@ -136,13 +136,30 @@ style="background-image:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwA
 
   <div class="about-bio-col">
     <p class="about-kicker">ABOUT ME</p>
-    <h1 class="about-headline">An expert backend engineer, techniques pursuer, and problem solver</h1>
-    <p class="about-bio">I specialize in building POCs including verifying business strategies or resolving some pain points in the works. I love writing tools that are beneficial to anything. In my career history, I have worked on many projects in performance tuning and architecture design</p>
+    <h1 class="about-headline">Engineering leader for DevOps, backend and systems architecture</h1>
+    <p class="about-bio">Most recently CTO at Unnotech, where I looked after DevOps, backend and systems architecture and planned the work of a ten-person R&amp;D team. What I build is usually the layer a team ships on: an IaC repository that deploys every environment the same way, an internal deployment platform, and AI tools that review code and triage errors. I write the core parts myself.</p>
     <div class="about-cta-row">
       <span class="about-cta-label">Enjoy reading and writing blog posts</span>
       <a href="/blog" class="btn-subtle">Read the blog →</a>
     </div>
   </div>
+</section>
+
+<section class="about-principles" aria-labelledby="about-principles-title">
+  <div class="section-head">
+    <h2 class="section-title" id="about-principles-title">How I Work</h2>
+  </div>
+  <dl class="principles-list">
+    <div class="principle">
+      <dt class="principle-title">Measure first, then decide</dt>
+<dd class="principle-body">I check an idea against production data or an A/B run before it becomes the plan. Error triage went live only after all 368 issues from a month had been checked by hand and its precision on code errors reached 87.4%. For noisy alerts I compared two fixes: changing only how long a condition has to hold, with every threshold left alone, cut firings by 94%.</dd>    </div>
+    <div class="principle">
+      <dt class="principle-title">Big changes come with a runbook and evidence</dt>
+<dd class="principle-body">Every major change ships with a runbook, the evidence that it worked and its review rounds, so anyone can see what was done and why without having to ask me.</dd>    </div>
+    <div class="principle">
+      <dt class="principle-title">Agents do the legwork, people make the calls</dt>
+<dd class="principle-body">I run development with teams of AI agents. Agents research, implement and review; people decide, approve production changes and merge.</dd>    </div>
+  </dl>
 </section>
 
 <section class="about-career">
@@ -151,6 +168,44 @@ style="background-image:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwA
   </div>
 
   <div class="career-timeline">
+    <article class="career-entry">
+      <span class="career-dot" aria-hidden="true"></span>
+      <div class="career-card">
+        <div class="career-card-head">
+          <h3 class="career-role">
+            Unnotech <span class="career-sep">/</span> CTO
+          </h3>
+          <span class="career-period">2025-04 ~ 2026-12</span>
+        </div>
+
+        <p class="career-summary">Rejoined Unnotech to lead engineering: owned DevOps, backend and systems architecture, and planned the work of a ten-person R&amp;D team (5 backend, 5 frontend) behind a multi-brand online platform and a partner&#39;s white-label platform.</p>
+
+        <div class="career-skills" aria-label="Skills">
+          <span class="post-tag">Kubernetes</span>
+          <span class="post-tag">GCP / GKE</span>
+          <span class="post-tag">Terraform</span>
+          <span class="post-tag">Ansible</span>
+          <span class="post-tag">Helm</span>
+          <span class="post-tag">Dagger</span>
+          <span class="post-tag">Python</span>
+          <span class="post-tag">FastAPI</span>
+          <span class="post-tag">Go</span>
+          <span class="post-tag">PostgreSQL</span>
+          <span class="post-tag">Redis</span>
+          <span class="post-tag">Prometheus</span>
+          <span class="post-tag">LLM agents</span>
+        </div>
+
+        <ul class="career-highlights">
+          <li>Led incident response and recovery.</li>
+          <li>Built a centralized IaC repository from scratch (Ansible, Terraform, Dagger in Go) that deploys 50+ environments from one Helm chart, and scaled a partner platform from 1 to 10+ production environments.</li>
+          <li>Planned our internal deployment platform from zero and built its core: one dispatcher for three deploy entry points, cross-cluster Helm drift checks and daily renewal of 19 VM certificates. Rebuilt its RBAC in 3 days (9 PRs) and moved 9 admins to least privilege.</li>
+          <li>Designed AI-assisted engineering: multi-stage PR review, a code knowledge graph with about 4x faster indexing, an isolated coding sandbox, and leak-proof evaluations for choosing models.</li>
+          <li>Built error triage that turns about 100 new issues a day into about 2 production incidents, and cut alert noise without loosening a single threshold.</li>
+          <li>Built a video-streaming aggregation platform from the first commit: backend, tests and Helm/CI pipeline in production in 8 days. Then moved transcoding onto its own autoscaled workers and led the team that grew it.</li>
+        </ul>
+      </div>
+    </article>
     <article class="career-entry">
       <span class="career-dot" aria-hidden="true"></span>
       <div class="career-card">
@@ -182,17 +237,17 @@ style="background-image:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwA
         </div>
 
         <ul class="career-highlights">
-          <li>Increased the efficiency of the betting API by 70% and optimized other APIs, including the reporting system, by 30%.</li>
+          <li>Increased the efficiency of a core API by 70% and optimized other APIs, including the reporting system, by 30%.</li>
           <li>Automated frontend CD processes using Ansible, replacing error-prone manual shell scripts.</li>
-          <li>Helped Standardize and migrate CI/CD pipelines from Jenkins to Drone CI utilizing Helm across all projects.</li>
+          <li>Helped standardize and migrate CI/CD pipelines from Jenkins to Drone CI utilizing Helm across all projects.</li>
           <li>Optimized cloud infrastructure through detailed machine cost analysis and resource usage improvements.</li>
-          <li>Designed and implemented a proxy cache server using Caddy</li>
+          <li>Designed and implemented a proxy cache server using Caddy.</li>
           <li>Led the end-to-end design and development of a trading platform, including order matching, crypto wallets, and withdraw/deposit transaction handling.</li>
           <li>Established and maintained blockchain nodes on AWS using Terraform.</li>
           <li>Developed custom Prometheus clients to enhance system monitoring and alerting.</li>
           <li>Collaborated with PM to refine the backend of a chat system similar to Sendbird.</li>
           <li>Implemented a custom chat SDK similar to Sendbird for seamless chat integrations.</li>
-          <li>Provided mentorship to team members by guiding architecture design decisions</li>
+          <li>Provided mentorship to team members by guiding architecture design decisions.</li>
         </ul>
       </div>
     </article>
@@ -243,7 +298,7 @@ style="background-image:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwA
           <span class="post-tag">Docker</span>
           <span class="post-tag">PostgreSQL</span>
           <span class="post-tag">Redis</span>
-          <span class="post-tag">Gitlab CI/CD</span>
+          <span class="post-tag">GitLab CI/CD</span>
           <span class="post-tag">Prometheus</span>
         </div>
 
@@ -251,7 +306,7 @@ style="background-image:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwA
           <li>Implemented CI pipelines for all services using GitLab CI.</li>
           <li>Established a robust monitoring system utilizing Prometheus.</li>
           <li>Managed cold data processing in MySQL without any downtime.</li>
-          <li>Successfully integrated multiple third-party game providers in just two months.</li>
+          <li>Successfully integrated multiple third-party providers in just two months.</li>
           <li>Redesigned the queue system to handle over 10 million orders per month.</li>
         </ul>
       </div>
@@ -275,8 +330,8 @@ style="background-image:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwA
           <span class="post-tag">PostgreSQL</span>
           <span class="post-tag">Redis</span>
           <span class="post-tag">Sass</span>
-          <span class="post-tag">mithril js</span>
-          <span class="post-tag">Angular JS</span>
+          <span class="post-tag">Mithril.js</span>
+          <span class="post-tag">AngularJS</span>
         </div>
 
         <ul class="career-highlights">
@@ -313,14 +368,15 @@ style="background-image:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwA
         </ul>
       </div>
     </article>
-  </div>
 
-  <div class="about-cv-cta paper-card">
-    <p>If you want to know my experience in detail, refer to my interactive CV gallery.</p>
-    <a href="/cv" class="btn-primary">
-      <span>Explore CV</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-    </a>
+    <div class="about-cv-cta">
+      <span class="career-dot career-dot--end" aria-hidden="true"></span>
+      <p>If you want to know my experience in detail, refer to my interactive CV gallery.</p>
+      <a href="/cv" class="btn-primary">
+        <span>Explore CV</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </div>
   </div>
 </section>
     </main>
@@ -387,7 +443,7 @@ style="background-image:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwA
       </div>
 
       <div class="footer-bottom">
-        <p class="footer-copyright">© Jing 2024. All rights reserved.</p>
+        <p class="footer-copyright">© Jing 2026. All rights reserved.</p>
         <div class="footer-socials">
           <a rel="noreferrer noopener" target="_blank" href="https://www.linkedin.com/in/yejingsin/" aria-label="LinkedIn">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
