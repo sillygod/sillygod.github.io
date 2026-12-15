@@ -816,16 +816,16 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">GCP</li>
               </ul>
 
-              <p class="cv-3d-project-desc">A lightweight monitoring service designed to detect system crashes, performance bottlenecks, or custom-defined thresholds and execute corresponding recovery actions. The goal is to enhance system resilience and ensure smoother operations.</p>
+              <p class="cv-3d-project-desc">A lightweight watchdog: it detects crashes, performance bottlenecks or custom thresholds, and runs the matching recovery action.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Implemented proactive recovery mechanisms to minimize system downtime.</span>
+                  <span>Recovers from known failures automatically, so they cause less downtime.</span>
                 </li>
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Provided automated workarounds to recover from system failures, improving overall robustness.</span>
+                  <span>Runs a workaround for each failure it knows, without waiting for a person.</span>
                 </li>
               </ul>
 
@@ -873,16 +873,16 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">Prometheus</li>
               </ul>
 
-              <p class="cv-3d-project-desc">A monitoring tool designed to trace Celery queue status across microservices, ensuring tasks transition correctly. It generates reports and provides real-time metrics via a custom Prometheus client, enabling Grafana-based monitoring.</p>
+              <p class="cv-3d-project-desc">Traces Celery queues across microservices to check that tasks move through them correctly. Its reports and live metrics go to Grafana through a custom Prometheus client.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Monitors Celery events and queue status to prune unnecessary tasks and detect stuck tasks with no consumers.</span>
+                  <span>Prunes unneeded tasks and finds tasks stuck with no consumer.</span>
                 </li>
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Identifies potential service bottlenecks and dynamically adjusts worker pool sizes for improved performance.</span>
+                  <span>Spots bottlenecks and resizes worker pools on the fly.</span>
                 </li>
               </ul>
 
@@ -930,16 +930,12 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">Helm</li>
               </ul>
 
-              <p class="cv-3d-project-desc">An on-chain multi-cryptocurrency wallet monitoring system designed to detect deposits and ensure withdrawals with high reliability and efficiency.</p>
+              <p class="cv-3d-project-desc">Watches our multi-currency wallets on chain: it detects deposits and makes sure withdrawals go through.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Provides a stable and efficient mechanism for detecting deposits and ensuring successful withdrawals.</span>
-                </li>
-                <li class="cv-3d-impact-item">
-                  <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Automates manual verification, reducing operational workload and human errors.</span>
+                  <span>Replaced manual verification, which cut operations work and human errors.</span>
                 </li>
               </ul>
 
@@ -987,12 +983,12 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">Helm</li>
               </ul>
 
-              <p class="cv-3d-project-desc">Developed an internal ETL pipeline to process and structure data, providing a reliable data interface for the reporting system.</p>
+              <p class="cv-3d-project-desc">An internal ETL pipeline that structures our data and gives the reporting system one dependable interface to query.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Served as an MVP, inspiring the team to leverage ETL for improving query efficiency and report generation speed.</span>
+                  <span>As an MVP, it showed the team how ETL could speed up queries and report generation.</span>
                 </li>
               </ul>
 
@@ -1036,12 +1032,12 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">Ansible AWX</li>
               </ul>
 
-              <p class="cv-3d-project-desc">Developed a Telegram bot that integrates with Google Cloud API and Ansible Tower API to streamline DevOps operations, reducing complexity and manual effort.</p>
+              <p class="cv-3d-project-desc">A Telegram bot on top of the Google Cloud and Ansible Tower APIs that runs routine DevOps tasks.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Automated routine tasks, such as certificate rotation and frontend deployment, reducing manual operations.</span>
+                  <span>Took routine work such as certificate rotation and frontend deploys off people&#39;s hands.</span>
                 </li>
               </ul>
 
@@ -1089,20 +1085,20 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">GCP</li>
               </ul>
 
-              <p class="cv-3d-project-desc">Redesigned the architecture of a legacy PHP-based streaming system to modernize and migrate it to Golang, improving maintainability, scalability, and performance.</p>
+              <p class="cv-3d-project-desc">Redesigned a legacy PHP streaming system and rewrote it in Go, making it easier to maintain and scale, and faster.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Containerized the legacy system to enhance development efficiency.</span>
+                  <span>Containerized the legacy system so development went faster.</span>
                 </li>
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Eliminated redundant legacy code, significantly improving system maintainability and performance.</span>
+                  <span>Removed redundant legacy code.</span>
                 </li>
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Designed a more flexible and scalable system structure.</span>
+                  <span>Gave it a more flexible structure that scales.</span>
                 </li>
               </ul>
 
@@ -1146,12 +1142,12 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">MySQL</li>
               </ul>
 
-              <p class="cv-3d-project-desc">Developed a migration tool to automate the transfer of static assets (e.g., images) from a legacy system to a new storage provider. The tool also performs a search-and-replace operation to update hardcoded links in both the database and project code.</p>
+              <p class="cv-3d-project-desc">Moves static files such as images from the legacy system to a new storage provider, then rewrites the hard-coded links to them in the database and the code.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Automated the migration process, reducing manual errors and ensuring data consistency.</span>
+                  <span>Automated the migration, keeping data consistent and avoiding manual mistakes.</span>
                 </li>
               </ul>
 
@@ -1196,16 +1192,16 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">Golang</li>
               </ul>
 
-              <p class="cv-3d-project-desc">A lightweight Dependency Injection (DI) and object lifecycle management library for Golang, designed to simplify resource management and improve modularity.</p>
+              <p class="cv-3d-project-desc">A small dependency-injection and object-lifecycle library for Go.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Adopted for internal use before Uber’s fx library was released, demonstrating early innovation in DI and resource management.</span>
+                  <span>We used it internally before Uber&#39;s fx was released.</span>
                 </li>
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Unified object initialization and improved maintainability.</span>
+                  <span>Gave every object one way to start up, which made the code easier to maintain.</span>
                 </li>
               </ul>
 
@@ -1248,12 +1244,12 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">PostgreSQL</li>
               </ul>
 
-              <p class="cv-3d-project-desc">Optimized the worker implementation within legacy system constraints to improve performance and throughput.</p>
+              <p class="cv-3d-project-desc">Reworked the workers of a legacy queue system, within its existing constraints, to raise throughput.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Increased worker throughput, improving input/output efficiency.</span>
+                  <span>Raised worker throughput; the queue system handled more than 10 million orders a month.</span>
                 </li>
               </ul>
 
@@ -1298,16 +1294,16 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">Docker Swarm</li>
               </ul>
 
-              <p class="cv-3d-project-desc">Designed and implemented a CI/CD pipeline using GitLab CI to automate and streamline the deployment process across all services.</p>
+              <p class="cv-3d-project-desc">Built CI/CD on GitLab CI for every service.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Standardized deployment workflows, reducing manual effort and improving deployment consistency.</span>
+                  <span>Every service deployed the same way, with less manual work.</span>
                 </li>
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Accelerated release cycles, enabling faster and more reliable software delivery.</span>
+                  <span>Releases went out faster and more reliably.</span>
                 </li>
               </ul>
 
@@ -1352,12 +1348,12 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">PostgreSQL</li>
               </ul>
 
-              <p class="cv-3d-project-desc">Collaborated with the business department to design and develop a highly customized internal CRM system using Django Admin. The system was tailored to streamline business operations and improve workflow efficiency.</p>
+              <p class="cv-3d-project-desc">An internal CRM built on Django Admin, shaped with the business team around how they work.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Automated repetitive tasks, allowing the business team to focus on more critical initiatives.</span>
+                  <span>Automated their repetitive tasks so they could spend time on more important work.</span>
                 </li>
               </ul>
 
@@ -1404,16 +1400,16 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">Bootstrap</li>
               </ul>
 
-              <p class="cv-3d-project-desc">Revamped the legacy social platform and brought in new social features such as matchmaking, encouraging engagement and meaningful connections.</p>
+              <p class="cv-3d-project-desc">Rebuilt a legacy social platform and added new social features such as matchmaking.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Established a modular project structure, reducing development time by 30%.</span>
+                  <span>Set up a modular project structure that cut development time by 30%.</span>
                 </li>
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Developed the core features.</span>
+                  <span>Built the core features.</span>
                 </li>
               </ul>
 
@@ -1458,16 +1454,16 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">Golang</li>
               </ul>
 
-              <p class="cv-3d-project-desc">A Caddy plugin for HTTP proxy caching. It rotates free certificates and serves cached responses to reduce the load on origin servers.</p>
+              <p class="cv-3d-project-desc">A Caddy plugin for HTTP proxy caching. It serves cached responses to take load off origin servers, and rotates free certificates.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Achieved zero downtime when reloading the proxy cache settings, so users were never interrupted.</span>
+                  <span>Reloads cache settings with zero downtime, so users are never interrupted.</span>
                 </li>
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Used free certificates for a large number of domains.</span>
+                  <span>Serves a large number of domains on free certificates.</span>
                 </li>
               </ul>
 
@@ -1512,12 +1508,12 @@ aria-current="step"          >
                 <li class="cv-3d-tech-pill">Emacs Lisp</li>
               </ul>
 
-              <p class="cv-3d-project-desc">A personal customized emacs to enhance my development experience and workflow.</p>
+              <p class="cv-3d-project-desc">My own Emacs configuration, built around how I work.</p>
 
               <ul class="cv-3d-impact-list" aria-label="Key impact">
                 <li class="cv-3d-impact-item">
                   <span class="cv-3d-impact-dot" aria-hidden="true"></span>
-                  <span>Reduced context switching and improved focus, resulting in higher-quality code and faster delivery.</span>
+                  <span>Cuts down context switching and helps me stay focused.</span>
                 </li>
               </ul>
 
